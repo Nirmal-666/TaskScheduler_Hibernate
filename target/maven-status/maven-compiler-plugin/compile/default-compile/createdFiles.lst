@@ -1,0 +1,5 @@
+entity\Task.class
+util\HibernateUtil.class
+dao\TaskDAO.class
+model\TaskTableModel.class
+ui\TaskSchedulerUIHibernate.class
